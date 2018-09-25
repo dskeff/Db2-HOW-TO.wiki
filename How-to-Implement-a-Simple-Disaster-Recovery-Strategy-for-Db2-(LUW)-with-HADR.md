@@ -9,6 +9,7 @@ Direct Link: [How to Implement a Simple Disaster Recovery Strategy for Db2 (LUW)
 5. Monitoring the HADR
 6. Maintenance of HADR
 7. References
+8. About the Author
 
 # 1. Pre-requirements
 
@@ -20,6 +21,7 @@ This step-by-step guide assumes that you had installed previously any version of
 And remember that if you do not have a regular license for this binary it will work for just 90 days. Do not forget to apply the right license to prevent future issues.
 
 # 2. Architecture Review
+
 
 
 # 3. Configuration of HADR
