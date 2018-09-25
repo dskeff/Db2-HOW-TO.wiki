@@ -20,9 +20,12 @@ This step-by-step guide assumes that you had installed previously any version of
 
 And remember that if you do not have a regular license for this binary it will work for just 90 days. Do not forget to apply the right license to prevent future issues.
 
-# 2. Architecture Review
+# 2. Architecture Cases Review
 
-
+![CASE 1 / THE BOTH DB2 SERVERS AT THE SAME SITE](#)
+![CASE 2 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES](#)
+![CASE 3 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES (ONE OF THEM IS ON THE CLOUD)](#)
+![CASE 4 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES (THE BOTH OF THEM IS ON THE SAME OR DIFFERENT CLOUD FLAVOR)](#)
 
 # 3. Configuration of HADR
 
