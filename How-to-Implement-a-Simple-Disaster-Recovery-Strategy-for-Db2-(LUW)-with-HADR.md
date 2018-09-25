@@ -1,4 +1,4 @@
-Direct Link: [How to Implement a Simple Disaster Recovery Strategy for Db2 (LUW) with HADR](https://github.com/dskeff/Db2-HOW-TO/wiki/How-to-implement-a-simple-disaster-recovery-strategy-for-Db2-with-HADR)
+Direct Link: [How to Implement a Simple Disaster Recovery Strategy for Db2 (LUW) with HADR](https://github.com/dskeff/Db2-HOW-TO/wiki/How-to-Implement-a-Simple-Disaster-Recovery-Strategy-for-Db2-(LUW)-with-HADR)
 
 # Agenda
 
