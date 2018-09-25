@@ -3,7 +3,7 @@ Direct Link: [How to Implement a Simple Disaster Recovery Strategy for Db2 (LUW)
 # Agenda
 
 1. Pre-requirements
-2. Architecture Review
+2. Architecture Cases Review
 3. Configuration of HADR
 4. Testing the HADR
 5. Monitoring the HADR
