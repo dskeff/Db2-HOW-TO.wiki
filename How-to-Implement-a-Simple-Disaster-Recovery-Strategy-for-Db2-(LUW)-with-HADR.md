@@ -15,8 +15,7 @@ Direct Link: [How to Implement a Simple Disaster Recovery Strategy for Db2 (LUW)
 
 This step-by-step guide assumes that you had installed previously any version of the Db2 V11.1 If you do not have performed this step please access the link below to get you own copy of Db2.
 
-   Download DB2 Fix Packs by version for DB2 for Linux, UNIX, and Windows</br>
-   https://www-01.ibm.com/support/docview.wss?uid=swg27007053
+   Download DB2 Fix Packs by version for DB2 for Linux, UNIX, and Windowshttps://www-01.ibm.com/support/docview.wss?uid=swg27007053
 
 And remember that if you do not have a regular license for this binary it will work for just 90 days. Do not forget to apply the right license to prevent future issues.
 
