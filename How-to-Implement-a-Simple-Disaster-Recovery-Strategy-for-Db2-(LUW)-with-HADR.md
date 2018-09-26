@@ -21,12 +21,19 @@ NOTE: And remember, if you do not have acquire a regular license for the binary 
 
 # 2. Architecture Cases Review
 
+You can use Db2 and HADR in many different kind of scenarios. Bellow I am going to share some simple one that can be used to implement the knowledge shared here:
+
 ![CASE 1 / THE BOTH DB2 SERVERS AT THE SAME SITE](https://github.com/dskeff/Db2-HOW-TO/blob/master/2018-09-25_180017.png)
 (...)
 
-![CASE 2 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES](#)
-![CASE 3 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES (ONE OF THEM IS ON THE CLOUD)](#)
-![CASE 4 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES (THE BOTH OF THEM IS ON THE SAME OR DIFFERENT CLOUD FLAVOR)](#)
+![CASE 2 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES](https://github.com/dskeff/Db2-HOW-TO/blob/master/2018-09-26_171429.png)
+(...)
+
+![CASE 3 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES (ONE OF THEM IS ON THE CLOUD)](https://github.com/dskeff/Db2-HOW-TO/blob/master/2018-09-26_171459.png)
+(...)
+
+![CASE 4 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES (THE BOTH OF THEM IS ON THE SAME OR DIFFERENT CLOUD FLAVOR)](https://github.com/dskeff/Db2-HOW-TO/blob/master/2018-09-26_171529.png)
+(...)
 
 # 3. Configuration of HADR
 
