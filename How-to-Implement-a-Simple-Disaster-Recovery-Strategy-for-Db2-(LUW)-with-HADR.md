@@ -4,12 +4,13 @@ Direct Link: [How to Implement a Simple Disaster Recovery Strategy for Db2 (LUW)
 
 1. Pre-requirements
 2. Architecture Cases Review
-3. Configuration of HADR
-4. Testing the HADR
-5. Monitoring the HADR
-6. Maintenance of HADR
-7. References
-8. About the Author
+3. Scenario Description
+4. Configuration of HADR
+5. Testing the HADR
+6. Monitoring the HADR
+7. Maintenance of HADR
+8. References
+9. About the Author
 
 # 1. Pre-requirements
 
@@ -35,16 +36,16 @@ You can use Db2 and HADR in many different kind of scenarios. Bellow I am going 
 ![CASE 4 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES (THE BOTH OF THEM IS ON THE SAME OR DIFFERENT CLOUD FLAVOR)](https://github.com/dskeff/Db2-HOW-TO/blob/master/2018-09-26_171529.png)
 (...)
 
-# 3. Configuration of HADR
+# 3. Scenario Description
 
+# 4. Configuration of HADR
 
-# 4. Testing the HADR
+# 5. Testing the HADR
 
+# 6. Monitoring the HADR
 
-# 5. Monitoring the HADR
+# 7. Maintenance of HADR
 
+# 8. References
 
-# 6. Maintenance of HADR
-
-
-# 7. References
+# 9. About the Author
