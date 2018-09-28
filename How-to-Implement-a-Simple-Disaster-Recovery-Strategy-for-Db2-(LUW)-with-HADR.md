@@ -3,14 +3,14 @@ Direct Link: [How to Implement a Simple Disaster Recovery Strategy for Db2 (LUW)
 # Agenda
 
 1. Pre-requirements
-2. Architecture Cases Review
-3. Scenario Description
-4. Configuration of HADR
-5. Testing the HADR
-6. Monitoring the HADR
-7. Maintenance of HADR
-8. References
-9. About the Author
+2. Architecture Overview, Case Description and Considerations
+3. Configuration of HADR
+4. Testing the HADR
+5. Monitoring the HADR
+6. Maintenance of HADR
+7. References
+8. About the Author
+
 
 # 1. Pre-requirements
 
@@ -20,9 +20,10 @@ Download DB2 Fix Packs by version for DB2 for Linux, UNIX, and Windows<br/>https
 
 NOTE: And remember, if you do not acquire a regular license for the binary it will work for just 90 days. Do not forget to apply the right license to prevent future stop issues.
 
-# 2. Architecture Cases Review
 
-You can use Db2 and HADR in many different kinds of scenarios. Usually, this is the first option in terms of disaster recovery (DR) option chosen by the DBAs. Starting from HADR, there are many options that can be used to make this strategy strength and robust. I am going to cover this option in future "HOW TO" articles.
+# 2. Architecture Overview, Case Description and Considerations
+
+The IBM Db2 offer many kinds of features to cover high availability (HA) and/or disaster recovery (DR) scenarios. One of the more used is Db2 and HADR. Usually, this is the first option in terms of DR option chosen by the DBAs. I believe this is because of the simplicity of its implementation. This versatile choice can be delivered in many different kinds of scenarios. The HADR permit today you to have more than one DR Db2 Server (maximum of three). So, If you have two or more sites you can use interesting approaches to build a strength DR strategy. Here I am going to be simplest and will explore four scenarios that can be configured between just two sites. I am going to cover other HADR options in future "HOW TO" articles.
 
 Bellow, I am going to share four simple scenarios that can be used to implement the knowledge shared here:
 
@@ -36,18 +37,23 @@ Figure 2 - Each Db2 Server resident on different sites. In this scenario, the di
 Figure 3 - Each Db2 Server resident on different sites. One of them resides on-premises. The other one resides in a Cloud site. In this scenario, just like in CASE 2, the distance between sites is a relevant factor about to decide about what type of SYNC mode is appropriated. This is a typical case of Hybrid Cloud. Half of the infra-structure resides on-premises and the other part resides on Cloud.
 
 ![CASE 4 / EACH DB2 SERVER RESIDENT ON DIFFERENT SITES (THE BOTH OF THEM IS ON THE SAME OR DIFFERENT CLOUD FLAVOR)](https://github.com/dskeff/Db2-HOW-TO/blob/master/2018-09-26_171529.png)
-Figure 4 - Each Db2 Server resident on different sites. One of them resides on-premises. The other one resides in a Cloud site. In this scenario, just like in CASE 2, the distance between sites is a relevant factor about to decide about what type of SYNC mode is appropriated. This is a typical case of Hybrid Cloud. Half of the infra-structure resides on-premises and the other part resides on Cloud.
+Figure 4 - Each Db2 Server resident on a different site. Both sites are Cloud sites. In this scenario, just like in CASE 2, the distance between sites is a relevant factor to decide about what type of SYNC mode is appropriated. This is a typical pure Cloud scenario. All of the infrastructures resides on Cloud at the same Cloud Player or in different Cloud Players.
 
-# 3. Scenario Description
 
-# 4. Configuration of HADR
+# 3. Configuration of HADR
 
-# 5. Testing the HADR
 
-# 6. Monitoring the HADR
+# 4. Testing the HADR
 
-# 7. Maintenance of HADR
 
-# 8. References
+# 5. Monitoring the HADR
 
-# 9. About the Author
+
+# 6. Maintenance of HADR
+
+
+# 7. References
+
+
+# 8. About the Author
+
