@@ -23,7 +23,7 @@ NOTE: And remember, if you do not acquire a regular license for the binary it wi
 
 # 2. Architecture Overview, Case Description and Considerations
 
-The IBM Db2 offer many kinds of features to cover high availability (HA) and/or disaster recovery (DR) scenarios. One of the more used is Db2 and HADR. Usually, this is the first option in terms of DR option chosen by the DBAs. I believe this is because of the simplicity of its implementation. This versatile choice can be delivered in many different kinds of scenarios. The HADR permit today you to have more than one DR Db2 Server (maximum of three). So, If you have two or more sites you can use interesting approaches to build a strength DR strategy. Here I am going to be simple and will explore four scenarios that can be configured between just two sites. I am going to cover other HADR options in future "HOW TO" articles.
+The IBM Db2 offer many kinds of features to cover high availability (HA) and/or disaster recovery (DR) scenarios. One of the more used is Db2 and HADR. Usually, this is the first choice in terms of DR option chosen by the DBAs. I believe it is because of the simplicity of its implementation. This versatile choice can be delivered in many different kinds of scenarios. The HADR permit today to you have more than one DR Db2 Server (maximum of three). So, If you have two or more sites you can use this interesting approach to build a strength DR strategy. Here I am going to be simple and will explore just one strategy among four scenarios that can be configured between just two sites. I am going to cover other HADR options and scenarios in the future of this "HOW TO" articles.
 
 Bellow, I am going to share four simple scenarios that can be used to implement the knowledge shared here:
 
@@ -54,6 +54,10 @@ Bellow, I am going to share four simple scenarios that can be used to implement 
 
 # 7. References
 
+IBM Knowlege Center (KC)
+IBM TechNotes (TN)
+IBM developerWorks (dW)
+IBM Redbooks (RB)
 
 # 8. About the Author
 
