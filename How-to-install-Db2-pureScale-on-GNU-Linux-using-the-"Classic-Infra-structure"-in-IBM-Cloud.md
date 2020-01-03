@@ -7,7 +7,7 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 
 # Db2 pureScale Architecture used in this HOW-TO guide
 ![Db2 pureScale Cluster](https://github.com/dskeff/Db2-HOW-TO/blob/master/Selection_493.png)
-**Figure 2** - The Db2 pureScale cluster used in the case is composed by two servers. Each server act in the pS cluster with two roles: Member (M) and Cache Facility (CF). This HOW-TO case was delivered using the "Classic Infrastructure" in the IBM Cloud.<br/><br/>
+**Figure 2** - The Db2 pureScale cluster used in the case is composed by two servers. Each server act in the pS cluster with two roles: Member (M) and Cache Facility (CF). This draw is derivated from "<b>Figure 1</b>". This HOW-TO case was delivered using the "Classic Infrastructure" in the IBM Cloud.<br/><br/>
 
 # IBM Cloud Infra-structure
 
