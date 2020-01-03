@@ -1,5 +1,5 @@
 # Overview
-The Db2 pureScale (pS) is one of the Db2's options for cover the "high availability" (HA) subject Db2 (a.k.a Db2 for Linux, UNIX and Windows). The Db2 pS properly delivery "continuous availability" (CA) that means that it is more than simple HA. Until now, the pS environment is designated exclusively for online transaction processing (OLTP) workloads scaling-out clusters improving the availability and scalability.
+The Db2 pureScale (pS) is one of the Db2's options for cover the "high availability" (HA) subject. The Db2 in this paper is used for reference the Db2 for Linux, UNIX and Windows. The Db2 pS properly delivery "continuous availability" (CA) that means that it is more than simple HA. Until now, the pS environment is designated exclusively for online transaction processing (OLTP) workloads scaling-out clusters improving the availability and scalability.
 
 # Db2 pureScale Architecture Components
 
@@ -11,6 +11,10 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 # IBM Cloud Infra-structure
 
 # Install Process
+## Pre-requirements review
+## Binary Installation
+## Instance Configuration
+## Post instalattion and configuration tests
 
 # References
 I - [Introduction to a Db2 pureScale environment](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.licensing.doc/doc/c0057442.html)<br>
