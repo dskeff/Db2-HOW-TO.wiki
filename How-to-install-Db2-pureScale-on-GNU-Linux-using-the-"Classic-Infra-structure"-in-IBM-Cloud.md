@@ -17,7 +17,7 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 3 - After perform the login, in the top of the main screen, choose "Catalog" in the bar;<br>
 4 - On the left side menu choose "Compute";<br>
 5 - The "Service" page will show a list of server options, choose "Virtual Server";<br>
-6 - The "Virtual server instance" page will show you a list of options for configure your server. For perform this HOW-TO guide was choosed:
+6 - The "Virtual server instance" page will show you a list of options for configure your server. For perform this HOW-TO guide was choosed the following options:
 * Type of virtual server: Public
 * Public instance: Quantity(1), Billing(Monthly), Hostname(bl1srv01),Domain(poc.ibm)
 * Location: NA South(DAL13 - Dallas)
