@@ -12,11 +12,11 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 # IBM Cloud Infra-structure
 
 # Install Process
-1 - Access the IBM Cloud site on: https://cloud.ibm.com/login;
-2 - Perform the login, if you have one, using your IBM ID. Case else create one here: https://cloud.ibm.com/registration;
-3 - After perform the login, in the top of the main screen, choose "Catalog" in the bar;
-4 - On the left side menu choose "Compute"
-5 - The "Service" page will show a list of server options, choose "Virtual Server"
+1 - Access the IBM Cloud site on: https://cloud.ibm.com/login;<br>
+2 - Perform the login, if you have one, using your IBM ID. Case else create one here: https://cloud.ibm.com/registration;<br>
+3 - After perform the login, in the top of the main screen, choose "Catalog" in the bar;<br>
+4 - On the left side menu choose "Compute";<br>
+5 - The "Service" page will show a list of server options, choose "Virtual Server";<br>
 6 - The "Virtual server instance" page will show you a list of options for configure your server. For perform this HOW-TO guide was choosed:
 * Type of virtual server: Public
 * Public instance: Quantity(1), Billing(Monthly), Hostname(bl1srv01),Domain(poc.ibm)
@@ -25,6 +25,7 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 * Image: Red Hat 7.x Minimal (64 bit) - HVM 
 * Attached storage disks: Disk(Boot disk), Type(SAN), Size(100 GB SAN)
 * Network interface: Uplink port speeds(1 Gbps non rate-limited public & private network uplinks), Public egress - bandwidth(1000 GB)
+<br>
 
 ## Pre-requirements review
 ## Binary Installation
