@@ -878,14 +878,163 @@ DB2 Setup log file finished at:  Mon Oct 21 08:25:07 AM 2019 CDT
 ============================================================
 ```
 
-<br>
-8 - ;<br>
-9 - ;<br>
-10 - ;<br>
 
 ## Instance Configuration
 
 ## Post Install and Basic Tests
+1 - Using the "instance owner" credentials, open one ssh session for each host provisioned for this HOW-TO guide: bl1srv01 and bl1srv02;<br>
+2 - The next steps should be executed in the servers listed in the "step 1" of this session;<br>
+3 - Review the state of the Db2 pureScale cluster instance:<br>
+
+```
+[db2ps1@bl1srv01 ~]$ db2instance -list
+ID	  TYPE	           STATE		HOME_HOST		CURRENT_HOST		ALERT	PARTITION_NUMBER	LOGICAL_PORT	NETNAME
+--	  ----	           -----		---------		------------		-----	----------------	------------	-------
+0	MEMBER	         STARTED		 bl1srv01		    bl1srv01		   NO	               0	           0	bl1srv01-1
+1	MEMBER	         STARTED		 bl1srv02		    bl1srv02		   NO	               0	           0	bl1srv02-1
+128	CF	         PRIMARY		 bl1srv01		    bl1srv01		   NO	               -	           0	bl1srv01-1
+129	CF	            PEER		 bl1srv02		    bl1srv02		   NO	               -	           0	bl1srv02-1
+
+HOSTNAME		   STATE		INSTANCE_STOPPED	ALERT
+--------		   -----		----------------	-----
+bl1srv02		  ACTIVE		              NO	   NO
+bl1srv01		  ACTIVE		              NO	   NO
+```
+
+<br>
+4 - Review the state of the resources of the Db2 pureScale cluster:<br>
+
+```
+[root@bl1srv01 ~]# lssam
+Online IBM.ResourceGroup:ca_db2ps1_0-rg Control=MemberInProblemState Nominal=Online
+        '- Online IBM.Application:ca_db2ps1_0-rs Control=MemberInProblemState
+                |- Failed offline IBM.Application:ca_db2ps1_0-rs:bl1srv01
+                '- Online IBM.Application:ca_db2ps1_0-rs:bl1srv02
+Online IBM.ResourceGroup:db2_db2ps1_0-rg Control=MemberInProblemState Nominal=Online
+        '- Online IBM.Application:db2_db2ps1_0-rs Control=MemberInProblemState
+                |- Failed offline IBM.Application:db2_db2ps1_0-rs:bl1srv01
+                '- Online IBM.Application:db2_db2ps1_0-rs:bl1srv02
+Online IBM.ResourceGroup:db2_db2ps1_1-rg Control=MemberInProblemState Nominal=Online
+        '- Online IBM.Application:db2_db2ps1_1-rs Control=MemberInProblemState
+                |- Failed offline IBM.Application:db2_db2ps1_1-rs:bl1srv01
+                '- Online IBM.Application:db2_db2ps1_1-rs:bl1srv02
+Online IBM.ResourceGroup:db2mnt-db2fs1_db2data-rg Nominal=Online
+        '- Online IBM.Application:db2mnt-db2fs1_db2data-rs
+                |- Pending online IBM.Application:db2mnt-db2fs1_db2data-rs:bl1srv01
+                '- Online IBM.Application:db2mnt-db2fs1_db2data-rs:bl1srv02
+Online IBM.ResourceGroup:db2mnt-db2sd_20191022114551-rg Nominal=Online
+        '- Online IBM.Application:db2mnt-db2sd_20191022114551-rs
+                |- Pending online IBM.Application:db2mnt-db2sd_20191022114551-rs:bl1srv01
+                '- Online IBM.Application:db2mnt-db2sd_20191022114551-rs:bl1srv02
+Offline IBM.ResourceGroup:idle_db2ps1_997_bl1srv01-rg Binding=Sacrificed Nominal=Online
+        '- Offline IBM.Application:idle_db2ps1_997_bl1srv01-rs
+                '- Offline IBM.Application:idle_db2ps1_997_bl1srv01-rs:bl1srv01
+Online IBM.ResourceGroup:idle_db2ps1_997_bl1srv02-rg Nominal=Online
+        '- Online IBM.Application:idle_db2ps1_997_bl1srv02-rs
+                '- Online IBM.Application:idle_db2ps1_997_bl1srv02-rs:bl1srv02
+Offline IBM.ResourceGroup:idle_db2ps1_998_bl1srv01-rg Binding=Sacrificed Nominal=Online
+        '- Offline IBM.Application:idle_db2ps1_998_bl1srv01-rs
+                '- Offline IBM.Application:idle_db2ps1_998_bl1srv01-rs:bl1srv01
+Online IBM.ResourceGroup:idle_db2ps1_998_bl1srv02-rg Nominal=Online
+        '- Online IBM.Application:idle_db2ps1_998_bl1srv02-rs
+                '- Online IBM.Application:idle_db2ps1_998_bl1srv02-rs:bl1srv02
+Offline IBM.ResourceGroup:idle_db2ps1_999_bl1srv01-rg Binding=Sacrificed Nominal=Online
+        '- Offline IBM.Application:idle_db2ps1_999_bl1srv01-rs
+                '- Offline IBM.Application:idle_db2ps1_999_bl1srv01-rs:bl1srv01
+Online IBM.ResourceGroup:idle_db2ps1_999_bl1srv02-rg Nominal=Online
+        '- Online IBM.Application:idle_db2ps1_999_bl1srv02-rs
+                '- Online IBM.Application:idle_db2ps1_999_bl1srv02-rs:bl1srv02
+Online IBM.ResourceGroup:primary_db2ps1_900-rg Nominal=Online
+        '- Online IBM.Application:primary_db2ps1_900-rs
+                |- Offline IBM.Application:primary_db2ps1_900-rs:bl1srv01
+                '- Online IBM.Application:primary_db2ps1_900-rs:bl1srv02
+Online IBM.Equivalency:ca_db2ps1_0-rg_group-equ
+        |- Online IBM.PeerNode:bl1srv01:bl1srv01
+        '- Online IBM.PeerNode:bl1srv02:bl1srv02
+Online IBM.Equivalency:cacontrol_db2ps1_equ
+        |- Offline IBM.Application:cacontrol_db2ps1_128_bl1srv01:bl1srv01
+        '- Online IBM.Application:cacontrol_db2ps1_129_bl1srv02:bl1srv02
+Online IBM.Equivalency:db2_db2ps1_0-rg_group-equ
+        |- Online IBM.PeerNode:bl1srv01:bl1srv01
+        '- Online IBM.PeerNode:bl1srv02:bl1srv02
+Online IBM.Equivalency:db2_db2ps1_1-rg_group-equ
+        |- Online IBM.PeerNode:bl1srv01:bl1srv01
+        '- Online IBM.PeerNode:bl1srv02:bl1srv02
+Online IBM.Equivalency:db2_public_network_db2ps1_0
+        |- Online IBM.NetworkInterface:eth1:bl1srv01
+        '- Online IBM.NetworkInterface:eth1:bl1srv02
+Online IBM.Equivalency:db2mnt-db2fs1_db2data-rg_group-equ
+        |- Online IBM.PeerNode:bl1srv01:bl1srv01
+        '- Online IBM.PeerNode:bl1srv02:bl1srv02
+Online IBM.Equivalency:db2mnt-db2sd_20191022114551-rg_group-equ
+        |- Online IBM.PeerNode:bl1srv01:bl1srv01
+        '- Online IBM.PeerNode:bl1srv02:bl1srv02
+Online IBM.Equivalency:idle_db2ps1_997_bl1srv01-rg_group-equ
+        '- Online IBM.PeerNode:bl1srv01:bl1srv01
+Online IBM.Equivalency:idle_db2ps1_997_bl1srv02-rg_group-equ
+        '- Online IBM.PeerNode:bl1srv02:bl1srv02
+Online IBM.Equivalency:idle_db2ps1_998_bl1srv01-rg_group-equ
+        '- Online IBM.PeerNode:bl1srv01:bl1srv01
+Online IBM.Equivalency:idle_db2ps1_998_bl1srv02-rg_group-equ
+        '- Online IBM.PeerNode:bl1srv02:bl1srv02
+Online IBM.Equivalency:idle_db2ps1_999_bl1srv01-rg_group-equ
+        '- Online IBM.PeerNode:bl1srv01:bl1srv01
+Online IBM.Equivalency:idle_db2ps1_999_bl1srv02-rg_group-equ
+        '- Online IBM.PeerNode:bl1srv02:bl1srv02
+Online IBM.Equivalency:instancehost_db2ps1-equ
+        |- Offline IBM.Application:instancehost_db2ps1_bl1srv01:bl1srv01
+        '- Online IBM.Application:instancehost_db2ps1_bl1srv02:bl1srv02
+Online IBM.Equivalency:primary_db2ps1_900-rg_group-equ
+        |- Online IBM.PeerNode:bl1srv01:bl1srv01
+        '- Online IBM.PeerNode:bl1srv02:bl1srv02
+```
+
+<br>
+5 - Create, Activate, Connect and Query sample data from the database SAMPLE:<br>
+
+```
+[db2ps1@bl1srv01 ~]$ db2sampl -sql && db2 activate db sample && db2 connect to sample && db2 "select * from DB2PS1.ACT"
+
+  Creating database "SAMPLE"...
+  Connecting to database "SAMPLE"...
+  Creating tables and data in schema "DB2PS1"...
+
+  'db2sampl' processing complete.
+
+DB20000I  The ACTIVATE DATABASE command completed successfully.
+
+   Database Connection Information
+
+ Database server        = DB2/LINUXX8664 11.1.4.4
+ SQL authorization ID   = DB2PS1
+ Local database alias   = SAMPLE
+
+
+ACTNO  ACTKWD ACTDESC             
+------ ------ --------------------
+    10 MANAGE MANAGE/ADVISE       
+    20 ECOST  ESTIMATE COST       
+    30 DEFINE DEFINE SPECS        
+    40 LEADPR LEAD PROGRAM/DESIGN 
+    50 SPECS  WRITE SPECS         
+    60 LOGIC  DESCRIBE LOGIC      
+    70 CODE   CODE PROGRAMS       
+    80 TEST   TEST PROGRAMS       
+    90 ADMQS  ADM QUERY SYSTEM    
+   100 TEACH  TEACH CLASSES       
+   110 COURSE DEVELOP COURSES     
+   120 STAFF  PERS AND STAFFING   
+   130 OPERAT OPER COMPUTER SYS   
+   140 MAINT  MAINT SOFTWARE SYS  
+   150 ADMSYS ADM OPERATING SYS   
+   160 ADMDB  ADM DATA BASES      
+   170 ADMDC  ADM DATA COMM       
+   180 DOC    DOCUMENT            
+
+  18 record(s) selected.
+```
+
+6 - If you arrive here you are able to complete this HOW-TO guide.<br>
 
 # References for More Information
 I - [IBM Cloud](https://cloud.ibm.com/login)<br>
