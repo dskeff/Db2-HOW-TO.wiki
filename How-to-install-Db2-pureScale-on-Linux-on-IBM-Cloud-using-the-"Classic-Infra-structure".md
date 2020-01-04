@@ -131,7 +131,8 @@ SELINUXTYPE=targeted
 ```
 
 <br>
-12 - ;<br>
+12 - Review if all "[Preinstallation checklist for Db2 pureScale Feature](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057204.html)" and "[Checking installation prerequisites by using the db2prereqcheck command](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/c0060302.html?pos=3)" are met;<br>
+13 - ;<br>
 
 
 ## Binary Download
