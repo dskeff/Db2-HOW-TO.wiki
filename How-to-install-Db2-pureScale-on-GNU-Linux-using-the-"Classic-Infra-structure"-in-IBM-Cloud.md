@@ -2,19 +2,18 @@
 The Db2 pureScale (pS) is one of the Db2's options for cover the "high availability" (HA) subject. The Db2 in this paper is used for reference the Db2 for Linux, UNIX and Windows. The Db2 pS properly delivery "continuous availability" (CA) that means that it is more than simple HA. Until now, the pS environment is designated exclusively for online transaction processing (OLTP) workloads scaling-out clusters improving the availability and scalability.
 
 # Db2 pureScale Architecture Components by IBM
-![Db2 pureScale Cluster](https://github.com/dskeff/Db2-HOW-TO/blob/master/Selection_496.png)
+![Db2 pureScale Cluster](https://github.com/dskeff/Db2-HOW-TO/blob/master/Selection_496.png)<br/>
 **Figure 1** - The Db2 pureScale cluster architecture provided by IBM in a overview presentation.<br/><br/>
 
 # Db2 pureScale Architecture used in this HOW-TO guide
-![Db2 pureScale Cluster](https://github.com/dskeff/Db2-HOW-TO/blob/master/Selection_493.png)
+![Db2 pureScale Cluster](https://github.com/dskeff/Db2-HOW-TO/blob/master/Selection_493.png)<br/>
 **Figure 2** - The Db2 pureScale cluster used in the case is composed by two servers. Each server act in the pS cluster with two roles: Member (M) and Cache Facility (CF). This draw is derivated from "<b>Figure 1</b>". This HOW-TO case was delivered using the "Classic Infrastructure" in the IBM Cloud.<br/><br/>
 
 # IBM Cloud Infra-structure
-
-# Install Process
+## Infra-structure Provisioning Activities
 1 - Access the IBM Cloud site on: https://cloud.ibm.com/login;<br>
-2 - Perform the login, if you have one, using your IBM ID. Case else create one here: https://cloud.ibm.com/registration;<br>
-3 - After perform the login, in the top of the main screen, choose "Catalog" in the bar;<br>
+2 - Perform the login if you have one using your IBM ID. Case else create one here: https://cloud.ibm.com/registration;<br>
+3 - After perform the login, in the top of the main screen, choose "Catalog" in the bar on the top of the page;<br>
 4 - On the left side menu choose "Compute";<br>
 5 - The "Service" page will show a list of server options, choose "Virtual Server";<br>
 6 - The "Virtual server instance" page will show you a list of options for configure your server. For perform this HOW-TO guide was choosed the following options (we need two of this kind of virtual server):
@@ -27,13 +26,18 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 * Network interface: Uplink port speeds(1 Gbps non rate-limited public & private network uplinks), Public egress - bandwidth(1000 GB)
 
 7 - Repeat the "step 6" and use "bl1srv02" the name of the "Hostname" on "Public instance"<br>
-8 - 
+8 - In the main screen, choose "Catalog" in the bar on the top of the page;<br>
+9 - On the left side menu choose "Storage";<br> 
+10 - The "Service" page will show a list of storage options, choose "Block Storage";<br>
 
-## Pre-requirements review
+
+# Db2 pureScale Installation Process
+## Pre-requirements Review
+## Binary Download
 ## Binary Installation
 ## Instance Configuration
-## Post instalattion and configuration tests
+## Post Install and Basic Tests
 
-# References
+# References for More Information
 I - [Introduction to a Db2 pureScale environment](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.licensing.doc/doc/c0057442.html)<br>
 II - [Installing a Db2 pureScale environment (Linux)](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0061541.html)<br>
