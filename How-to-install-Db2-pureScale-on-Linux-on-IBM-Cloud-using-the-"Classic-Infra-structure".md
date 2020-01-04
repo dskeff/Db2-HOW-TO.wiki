@@ -48,7 +48,7 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 ## Pre-requirements Review
 1 - Using "root" credentials, open one ssh session for each host provisioned for this HOW-TO guide: bl1srv01 and bl1srv02;<br>
 2 - The next steps should be executed in the servers listed in the "step 1";<br>
-3 - Confirm the OS release:<br>
+3 - Confirm the GNU/Linux release:<br>
 
 ```
 [root@bl2srv02 ~]# cat /etc/redhat-release 
@@ -56,7 +56,7 @@ Red Hat Enterprise Linux Server release 7.6 (Maipo)
 ```
 
 <br>
-4 - Verifying the linux kernel version:<br>
+4 - Confirm the GNU/Linux kernel version:<br>
 
 ```
 [root@bl2srv02 /tmp]# uname -a
@@ -64,7 +64,7 @@ Linux bl2srv02.bacen.poc 3.10.0-957.21.3.el7.x86_64 #1 SMP Fri Jun 14 02:54:29 E
 ```
 
 <br>
-5 - Install "unzip" package on the system as follow:<br>
+5 - Install each required package listed on ["Installation prerequisites for Db2 pureScale Feature (Intel Linux)"](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057441.html) looking for you choose GNU/Linux distro as follow:<br>
 
 ```
 [root@bl1srv02 /tmp]# yum install unzip -y
