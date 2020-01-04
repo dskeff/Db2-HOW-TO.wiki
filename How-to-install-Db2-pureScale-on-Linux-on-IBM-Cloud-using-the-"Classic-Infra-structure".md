@@ -41,6 +41,7 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 13 - On the "Resource List" page, expand the "Storage" option;<br>
 14 - Choose the first storage in the list. In this storage page detail, "Volume details" session, input in the "Notes" a description of this Block Storage, preferentially associating it with its function in Db2 pureScale cluster;<br>
 15 - Next, yet in this storage page detail, on the left menu, choose "Authorized hosts" and associate this Block Storage with the hosts "bl1srv01" and "bl1srv02";<br>
+16 - If you arrived here without any issues you are able to start the next session. Create a sheet on your computer with informations like: user name, password, hostname, host ip address and etc. of each of the hosts provisioned for perform this HOW-TO guide. This action will facilitate the next steps without you need to return every time to the IBM Cloud web site for recovery those information.
 
 # Db2 pureScale Installation Process
 ## Pre-requirements Review
