@@ -17,18 +17,19 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 4 - On the left side menu choose "Compute";<br>
 5 - The "Service" page will show a list of server options, choose "Virtual Server";<br>
 6 - The "Virtual server instance" page will show you a list of options for configure your server. For perform this HOW-TO guide was choosed the following options (we need two of this kind of virtual server):
-* Type of virtual server: Public
-* Public instance: Quantity(1), Billing(Monthly), Hostname(bl1srv01),Domain(poc.ibm)
-* Location: NA South(DAL13 - Dallas)
-* Profile: M1.16x128(vCPU=16; RAM=128GB)
-* Image: Red Hat 7.x Minimal (64 bit) - HVM 
-* Attached storage disks: Disk(Boot disk), Type(SAN), Size(100 GB SAN)
-* Network interface: Uplink port speeds(1 Gbps non rate-limited public & private network uplinks), Public egress - bandwidth(1000 GB)
+* <b>Type of virtual server:</b> Public
+* <b>Public instance:</b> Quantity(1), Billing(Monthly), Hostname(bl1srv01),Domain(poc.ibm)
+* <b>Location:</b> NA South(DAL13 - Dallas)
+* <b>Profile:</b> M1.16x128(vCPU=16; RAM=128GB)
+* <b>Image:</b> Red Hat 7.x Minimal (64 bit) - HVM 
+* <b>Attached storage disks:</b> Disk(Boot disk), Type(SAN), Size(100 GB SAN)
+* <b>Network interface:</b> Uplink port speeds(1 Gbps non rate-limited public & private network uplinks), Public egress - bandwidth(1000 GB)
 
 7 - Repeat the "step 6" and use "bl1srv02" the name of the "Hostname" on "Public instance"<br>
 8 - In the main screen, choose "Catalog" in the bar on the top of the page;<br>
 9 - On the left side menu choose "Storage";<br> 
 10 - The "Service" page will show a list of storage options, choose "Block Storage";<br>
+11 - The "Block Storage" page will show you a list of options for configure your Block Storage. For perform this HOW-TO guide was choosed the following options (we need two of this kind of Block Storage, one for Db2 pureScale Instance and Data; and other for the database Transaction Logs):
 
 
 # Db2 pureScale Installation Process
@@ -39,5 +40,7 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 ## Post Install and Basic Tests
 
 # References for More Information
-I - [Introduction to a Db2 pureScale environment](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.licensing.doc/doc/c0057442.html)<br>
-II - [Installing a Db2 pureScale environment (Linux)](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0061541.html)<br>
+I - [IBM Cloud Virtual Servers](https://cloud.ibm.com/docs/vsi?topic=virtual-servers-ordering-vs-public)<br>
+II - [IBM Cloud Storage - Block Storage](https://cloud.ibm.com/docs/infrastructure/BlockStorage?topic=BlockStorage-getting-started)<br>
+III - [Introduction to a Db2 pureScale environment](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.licensing.doc/doc/c0057442.html)<br>
+IV - [Installing a Db2 pureScale environment (Linux)](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0061541.html)<br>
