@@ -44,10 +44,16 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 16 - If you arrived here without any issues you are able to start the next session. Create a sheet on your computer with informations like: user name, password, hostname, host ip address and etc. of each of the hosts provisioned for perform this HOW-TO guide. This action will facilitate the next steps without you need to return every time to the IBM Cloud web site for recovery those information.
 
 # Db2 pureScale Installation Process
+
 ## Pre-requirements Review
+
 ## Binary Download
+Access the site "[Download DB2 Fix Packs by version for DB2 for Linux, UNIX and Windows](https://www.ibm.com/support/pages/download-db2-fix-packs-version-db2-linux-unix-and-windows)" for perform the download of the Db2 binary. At the moment where this HOW-TO was executed, the last Db2 release available is V11.1.4.4a.
+
 ## Binary Installation
+
 ## Instance Configuration
+
 ## Post Install and Basic Tests
 
 # References for More Information
