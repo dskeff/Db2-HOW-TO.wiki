@@ -64,7 +64,7 @@ Linux bl2srv02.bacen.poc 3.10.0-957.21.3.el7.x86_64 #1 SMP Fri Jun 14 02:54:29 E
 ```
 
 <br>
-5 - Install each required library by your OS as instruct in the reference: [Installation prerequisites for Db2 pureScale Feature (Intel Linux)](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057441.html)<br>
+5 - Install each required library by your OS as instruct in the reference: [Installation prerequisites for Db2 pureScale Feature](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057441.html)<br>
 
 ```
 [root@bl1srv02 /tmp]# yum install unzip -y
@@ -107,15 +107,31 @@ Complete!
 ```
 
 <br>
-4 - Install "unzip" package on the system;<br>
-5 - Install "unzip" package on the system;<br>
-6 - Install "unzip" package on the system;<br>
-7 - Install "unzip" package on the system;<br>
-8 - Install "unzip" package on the system;<br>
-9 - Install "unzip" package on the system;<br>
-10 - Install "unzip" package on the system;<br>
-11 - Install "unzip" package on the system;<br>
+6 - Review each "Storage hardware requirements" and "Network prerequisites" explained on the reference: [Installation prerequisites for Db2 pureScale Feature](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057441.html)<br>
+7 - Adjust the Kernel parameters as explained on the reference: [Modifying kernel parameters](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0008238.html?pos=3);<br>
+8 - In this HOW-TO guide we choose use SOCKET TCPIP as the protocol for Shared Communication Area (SCA) of our Db2 pureScale Cluster. Adjust your file /etc/hosts like described in "[Configuring a TCP/IP network - Linux](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/c0061563.html)";<br>
+9 - Configure the OpenSSH like instruct in: "[Installing and setting up OpenSSH](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0055342.html?pos=3)";<br>
+10 - Create user and groups as following: "[Creating required users for a Db2 pureScale Feature installation](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0055374.html?pos=2)";<br>
+11 - Disable SELINUX as follow:<br>
 
+```
+[root@bl2srv02 ~]# cat /etc/sysconfig/selinux
+
+# This file controls the state of SELinux on the system.
+# SELINUX= can take one of these three values:
+#     enforcing - SELinux security policy is enforced.
+#     permissive - SELinux prints warnings instead of enforcing.
+#     disabled - No SELinux policy is loaded.
+SELINUX=disabled
+# SELINUXTYPE= can take one of three two values:
+#     targeted - Targeted processes are protected,
+#     minimum - Modification of targeted policy. Only selected processes are protected. 
+#     mls - Multi Level Security protection.
+SELINUXTYPE=targeted
+```
+
+<br>
+12 - ;<br>
 
 
 ## Binary Download
