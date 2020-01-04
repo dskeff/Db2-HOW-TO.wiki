@@ -290,7 +290,598 @@ server_t/db2/.ese
 ```
 
 <br>
-6 - ;<br>
+6 - Access the folder "/tmp/ibm/db2/server_t" and execute the binary install:<br>
+
+```
+[root@bl2srv02 server_t]# ./db2_install
+Read the license agreement file in the db2/license directory.
+
+***********************************************************
+To accept those terms, enter "yes". Otherwise, enter "no" to cancel the install process. [yes/no]
+yes
+ 
+ 
+Default directory for installation of products - /opt/ibm/db2/V11.1
+
+***********************************************************
+Install into default directory (/opt/ibm/db2/V11.1) ? [yes/no] 
+no
+Enter the full path of the base installation directory:
+
+------------------------------------------------
+/opt/ibm/db2/V11.1.4.4a
+ 
+ 
+Specify one of the following keywords to install DB2 products.
+
+  SERVER 
+  CONSV 
+  CLIENT 
+  RTCL 
+ 
+Enter "help" to redisplay product names.
+
+Enter "quit" to exit.
+
+***********************************************************
+SERVER
+***********************************************************
+Do you want to install the DB2 pureScale Feature? [yes/no] 
+yes
+DB2 installation is being initialized.
+
+ Total number of tasks to be performed: 63 
+Total estimated time for all tasks to be performed: 2848 second(s) 
+
+Task #1 start
+Description: Checking license agreement acceptance 
+Estimated time 1 second(s) 
+Task #1 end 
+
+Task #2 start
+Description: Base Client Support for installation with root privileges 
+Estimated time 3 second(s) 
+Task #2 end 
+
+Task #3 start
+Description: Product Messages - English 
+Estimated time 14 second(s) 
+Task #3 end 
+
+Task #4 start
+Description: Base client support 
+Estimated time 366 second(s) 
+Task #4 end 
+
+Task #5 start
+Description: Java Runtime Support 
+Estimated time 210 second(s) 
+Task #5 end 
+
+Task #6 start
+Description: Java Help (HTML) - English 
+Estimated time 7 second(s) 
+Task #6 end 
+
+Task #7 start
+Description: Base server support for installation with root privileges 
+Estimated time 8 second(s) 
+Task #7 end 
+
+Task #8 start
+Description: Global Secure ToolKit 
+Estimated time 69 second(s) 
+Task #8 end 
+
+Task #9 start
+Description: Java support 
+Estimated time 13 second(s) 
+Task #9 end 
+
+Task #10 start
+Description: SQL procedures 
+Estimated time 3 second(s) 
+Task #10 end 
+
+Task #11 start
+Description: ICU Utilities 
+Estimated time 34 second(s) 
+Task #11 end 
+
+Task #12 start
+Description: Java Common files 
+Estimated time 18 second(s) 
+Task #12 end 
+
+Task #13 start
+Description: Base server support 
+Estimated time 622 second(s) 
+Task #13 end 
+
+Task #14 start
+Description: Control Center Help (HTML) - English 
+Estimated time 13 second(s) 
+Task #14 end 
+
+Task #15 start
+Description: Relational wrappers common 
+Estimated time 3 second(s) 
+Task #15 end 
+
+Task #16 start
+Description: DB2 data source support 
+Estimated time 6 second(s) 
+Task #16 end 
+
+Task #17 start
+Description: ODBC data source support 
+Estimated time 222 second(s) 
+Task #17 end 
+
+Task #18 start
+Description: Teradata data source support 
+Estimated time 4 second(s) 
+Task #18 end 
+
+Task #19 start
+Description: Spatial Extender server support 
+Estimated time 18 second(s) 
+Task #19 end 
+
+Task #20 start
+Description: Scientific Data Sources 
+Estimated time 5 second(s) 
+Task #20 end 
+
+Task #21 start
+Description: JDBC data source support 
+Estimated time 154 second(s) 
+Task #21 end 
+
+Task #22 start
+Description: IBM Software Development Kit (SDK) for Java(TM) 
+Estimated time 53 second(s) 
+Task #22 end 
+
+Task #23 start
+Description: DB2 LDAP support 
+Estimated time 4 second(s) 
+Task #23 end 
+
+Task #24 start
+Description: DB2 Instance Setup wizard 
+Estimated time 25 second(s) 
+Task #24 end 
+
+Task #25 start
+Description: Structured file data sources 
+Estimated time 5 second(s) 
+Task #25 end 
+
+Task #26 start
+Description: Integrated Flash Copy Support 
+Estimated time 3 second(s) 
+Task #26 end 
+
+Task #27 start
+Description: General Parallel File System (GPFS) 
+Estimated time 100 second(s) 
+Task #27 end 
+
+Task #28 start
+Description: Oracle data source support 
+Estimated time 4 second(s) 
+Task #28 end 
+
+Task #29 start
+Description: Connect support 
+Estimated time 3 second(s) 
+Task #29 end 
+
+Task #30 start
+Description: Application data sources 
+Estimated time 4 second(s) 
+Task #30 end 
+
+Task #31 start
+Description: Spatial Extender client 
+Estimated time 3 second(s) 
+Task #31 end 
+
+Task #32 start
+Description: SQL Server data source support 
+Estimated time 4 second(s) 
+Task #32 end 
+
+Task #33 start
+Description: Communication support - TCP/IP 
+Estimated time 3 second(s) 
+Task #33 end 
+
+Task #34 start
+Description: Tivoli SA MP 
+Estimated time 300 second(s) 
+Task #34 end 
+
+Task #35 start
+Description: Base application development tools 
+Estimated time 38 second(s) 
+Task #35 end 
+
+Task #36 start
+Description: DB2 Update Service 
+Estimated time 4 second(s) 
+Task #36 end 
+
+Task #37 start
+Description: Parallel Extension 
+Estimated time 3 second(s) 
+Task #37 end 
+
+Task #38 start
+Description: EnterpriseDB code 
+Estimated time 4 second(s) 
+Task #38 end 
+
+Task #39 start
+Description: Replication tools 
+Estimated time 60 second(s) 
+Task #39 end 
+
+Task #40 start
+Description: Cluster Caching Facility 
+Estimated time 67 second(s) 
+Task #40 end 
+
+Task #41 start
+Description: Sample database source 
+Estimated time 4 second(s) 
+Task #41 end 
+
+Task #42 start
+Description: itlm 
+Estimated time 3 second(s) 
+Task #42 end 
+
+Task #43 start
+Description: DB2 Text Search 
+Estimated time 123 second(s) 
+Task #43 end 
+
+Task #44 start
+Description: Command Line Processor Plus 
+Estimated time 6 second(s) 
+Task #44 end 
+
+Task #45 start
+Description: Sybase data source support 
+Estimated time 3 second(s) 
+Task #45 end 
+
+Task #46 start
+Description: Informix data source support 
+Estimated time 4 second(s) 
+Task #46 end 
+
+Task #47 start
+Description: Federated Data Access Support 
+Estimated time 3 second(s) 
+Task #47 end 
+
+Task #48 start
+Description: IBM DB2 pureScale Feature 
+Estimated time 3 second(s) 
+Task #48 end 
+
+Task #49 start
+Description: First Steps 
+Estimated time 3 second(s) 
+Task #49 end 
+
+Task #50 start
+Description: Product Signature for DB2 Server Edition 
+Estimated time 7 second(s) 
+Task #50 end 
+
+Task #51 start
+Description: Guardium Installation Manager Client 
+Estimated time 36 second(s) 
+Task #51 end 
+
+Task #52 start
+Description: Setting DB2 library path 
+Estimated time 180 second(s) 
+Task #52 end 
+
+Task #53 start
+Description: Copying DB2 image 
+Estimated time 600 second(s) 
+Task #53 end 
+
+Task #54 start
+Description: Installing or updating DB2 HA scripts for IBM Tivoli System Automation for Multiplatforms (Tivoli SA MP) 
+Estimated time 40 second(s) 
+Task #54 end 
+
+Task #55 start
+Description: Installing or updating DB2 Cluster Scripts for IBM General Parallel File System (GPFS) 
+Estimated time 40 second(s) 
+Task #55 end 
+
+Task #56 start
+Description: Installing or updating DB2 SSH Utilities 
+Estimated time 5 second(s) 
+Task #56 end 
+
+Task #57 start
+Description: Compiling GPL 
+Estimated time 30 second(s) 
+Task #57 end 
+
+Task #58 start
+Description: Executing control tasks 
+Estimated time 20 second(s) 
+Task #58 end 
+
+Task #59 start
+Description: Updating global registry 
+Estimated time 20 second(s) 
+Task #59 end 
+
+Task #60 start
+Description: Updating the db2ls and db2greg link 
+Estimated time 1 second(s) 
+Task #60 end 
+
+Task #61 start
+Description: Registering DB2 licenses 
+Estimated time 5 second(s) 
+Task #61 end 
+
+Task #62 start
+Description: Setting default global profile registry variables 
+Estimated time 1 second(s) 
+Task #62 end 
+
+Task #63 start
+Description: Initializing instance list 
+Estimated time 5 second(s) 
+Task #63 end 
+
+Task #64 start
+Description: Registering DB2 Update Service 
+Estimated time 30 second(s) 
+Task #64 end 
+
+Task #65 start
+Description: Updating global profile registry 
+Estimated time 3 second(s) 
+Task #65 end 
+
+The execution completed successfully.
+
+For more information see the DB2 installation log at
+"/tmp/db2_install.log.49910".
+```
+
+<br>
+7 - It is important for the success of Db2 pureScale instance configuration that each binary installation happen with out errors. For grant that always review the "DB2 installation log":<br>
+
+```
+[root@bl2srv02 server_t]# cat /tmp/db2_install.log.49910
+
+DB2 Setup log file started at:  Mon Oct 21 08:21:20 AM 2019 CDT
+============================================================
+
+Operating system information: Linux 3.10.0-957.21.3.el7.x86_64.#1 SMP Fri Jun 14 02:54:29 EDT 2019 x86_64 
+                                        
+Product to install:                     	DB2 Server Edition 
+                                        
+Previously Installed Components:        
+                                        
+Components to be installed:             
+    Base client support                 	
+    Java support                        	
+    SQL procedures                      	
+    Base server support                 	
+    DB2 data source support             	
+    ODBC data source support            	
+    Teradata data source support        	
+    Spatial Extender server support     	
+    Scientific Data Sources             	
+    JDBC data source support            	
+    IBM Software Development Kit (SDK) for Java(TM) 	
+    DB2 LDAP support                    	
+    DB2 Instance Setup wizard           	
+    Structured file data sources        	
+    Integrated Flash Copy Support       	
+    General Parallel File System (GPFS) 	
+    Oracle data source support          	
+    Connect support                     	
+    Application data sources            	
+    Spatial Extender client             	
+    SQL Server data source support      	
+    Communication support - TCP/IP      	
+    Tivoli SA MP                        	
+    Base application development tools  	
+    DB2 Update Service                  	
+    Replication tools                   	
+    Sample database source              	
+    DB2 Text Search                     	
+    Sybase data source support          	
+    Informix data source support        	
+    Federated Data Access Support       	
+    IBM DB2 pureScale Feature           	
+    First Steps                         	
+    Guardium Installation Manager Client 	
+                                        
+Languages:                              
+                                        
+Target directory:                       	/opt/ibm/db2/V11.1.4.4a
+                                        
+Space required:                         	4072 MB 
+Install IBM Tivoli System Automation for Multiplatforms (Tivoli SA MP): 	Yes 
+                                        
+                                        
+                                        
+                                        
+
+Checking license agreement acceptance :.......Success 
+Installing: BASE_CLIENT_R
+
+Installing: DB2_PRODUCT_MESSAGES_EN
+
+Installing: BASE_CLIENT
+
+Installing: JAVA_RUNTIME_SUPPORT
+
+Installing: DB2_JAVA_HELP_EN
+
+Installing: BASE_DB2_ENGINE_R
+
+Installing: GSK
+
+Installing: JAVA_SUPPORT
+
+Installing: SQL_PROCEDURES
+
+Installing: ICU_SUP
+
+Installing: JAVA_COMMON_FILES
+
+Installing: BASE_DB2_ENGINE
+
+Installing: DB2_CONTROL_CENTER_HELP_EN
+
+Installing: RELATIONAL_WRAPPERS_COMMON
+
+Installing: DB2_DATA_SOURCE_SUPPORT
+
+Installing: ODBC_DATA_SOURCE_SUPPORT
+
+Installing: TERADATA_DATA_SOURCE_SUPPORT
+
+Installing: SPATIAL_EXTENDER_SERVER_SUPPORT
+
+Installing: IINR_SCIENTIFIC_WRAPPER
+
+Installing: JDBC_DATA_SOURCE_SUPPORT
+
+Installing: JDK
+
+Installing: LDAP_EXPLOITATION
+
+Installing: INSTANCE_SETUP_SUPPORT
+
+Installing: IINR_STRUCTURED_FILES_WRAPPER
+
+Installing: ACS
+
+Installing: GPFS
+
+Installing: ORACLE_DATA_SOURCE_SUPPORT
+
+Installing: CONNECT_SUPPORT
+
+Installing: IINR_APPLICATIONS_WRAPPER
+
+Installing: SPATIAL_EXTENDER_CLIENT_SUPPORT
+
+Installing: SQL_SERVER_DATA_SOURCE_SUPPORT
+
+Installing: COMMUNICATION_SUPPORT_TCPIP
+
+Installing: TSAMP
+
+Installing: APPLICATION_DEVELOPMENT_TOOLS
+
+Installing: DB2_UPDATE_SERVICE
+
+Installing: DATABASE_PARTITIONING_SUPPORT
+
+Installing: EDB
+
+Installing: REPL_CLIENT
+
+Installing: CF
+
+Installing: DB2_SAMPLE_DATABASE
+
+Installing: ITLM
+
+Installing: TEXT_SEARCH
+
+Installing: CLPPLUS
+
+Installing: SYBASE_DATA_SOURCE_SUPPORT
+
+Installing: INFORMIX_DATA_SOURCE_SUPPORT
+
+Installing: FED_DATA_SOURCE_SUPPORT
+
+Installing: PURESCALE
+
+Installing: FIRST_STEPS
+
+Installing: ESE_PRODUCT_SIGNATURE
+
+Installing: GUARDIUM_INST_MNGR_CLIENT
+
+Installing DB2 file sets :.......Success 
+DBI1514I  The DB2 High Availability (HA) scripts for the IBM Tivoli
+      System Automation for Multiplatforms (SA MP) were successfully
+      installed.
+
+Explanation: 
+
+You need DB2 HA scripts to use SA MP with the DB2 HA feature.
+
+These DB2 HA scripts are located at /usr/sbin/rsct/sapolicies/db2. The
+database product installer detects whether these DB2 HA scripts need to
+be installed or updated.
+
+User response: 
+
+No action is required.
+
+
+Installing or updating DB2 HA scripts for IBM Tivoli System Automation for Multiplatforms (Tivoli SA MP) :.......Success 
+Installing or updating DB2 Cluster Scripts for IBM General Parallel File System (GPFS) :.......Success 
+Installing or updating DB2 SSH Utilities :.......Success 
+Compiling GPL :.......Success 
+Executing control tasks :.......Success 
+Updating global registry :.......Success 
+Updating the db2ls and db2greg link :.......Success 
+Registering DB2 licenses :.......Success 
+Setting default global profile registry variables :.......Success 
+Initializing instance list :.......Success 
+Registering DB2 Update Service :.......Success 
+Updating global profile registry :.......Success 
+
+Post-installation instructions 
+-------------------------------
+
+Required steps: 
+Set up a DB2 instance to work with DB2. 
+
+Optional steps: 
+Refer to "What's new" https://www-01.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.wn.doc/doc/r0051514.html in the DB2 Information Center to learn about the new functions for DB2 V11.1. 
+
+Open First Steps by running "db2fs" using a valid user ID such as the DB2 instance owner's ID. You will need to have DISPLAY set and a supported web browser in the path of this user ID. 
+
+Ensure that you have the correct license entitlements for DB2 products and features installed on this machine. Each DB2 product or feature comes with a license certificate file (also referred to as a license key) that is distributed on an Activation CD, which also includes instructions for applying the license file. If you purchased a base DB2 product, as well as, separately priced features, you might need to install more than one license certificate. The Activation CD for your product or feature can be downloaded from Passport Advantage if it is not part of the physical media pack you received from IBM. For more information about licensing, search the Information Center (https://www-01.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.kc.doc/welcome.html) using terms such as "license compliance", "licensing" or "db2licm". 
+
+To use your DB2 database product, you must have a valid license. For information about obtaining and applying DB2 license files, see http://www-01.ibm.com/support/knowledgecenter/SSEPGG_11.1.0/com.ibm.db2.luw.qb.server.doc/doc/c0061199.html. 
+
+
+DB2 Setup log file finished at:  Mon Oct 21 08:25:07 AM 2019 CDT
+============================================================
+```
+
+<br>
+8 - ;<br>
+9 - ;<br>
+10 - ;<br>
 
 ## Instance Configuration
 
