@@ -48,9 +48,15 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 ## Pre-requirements Review
 1 - Using "root" credentials, open one ssh session for each host provisioned for this HOW-TO guide: bl1srv01 and bl1srv02;<br>
 2 - The next steps should be executed in the servers listed in the "step 1";<br>
-3 - Install "unzip" package on the system as follow:<br>
+3 - Verifying the linux kernel version:<br>
 ```
-[root@bl1srv02 db2]# yum install unzip -y
+[root@bl2srv02 /tmp]# uname -a
+Linux bl2srv02.bacen.poc 3.10.0-957.21.3.el7.x86_64 #1 SMP Fri Jun 14 02:54:29 EDT 2019 x86_64 x86_64 x86_64 GNU/Linux
+```
+<br>
+4 - Install "unzip" package on the system as follow:<br>
+```
+[root@bl1srv02 /tmp]# yum install unzip -y
 Loaded plugins: product-id, search-disabled-repos, subscription-manager
 rhel-7-server-optional-rpms                                                                                                                                                                                            | 1.8 kB  00:00:00     
 rhel-7-server-rpms                                                                                                                                                                                                     | 2.0 kB  00:00:00     
