@@ -27,7 +27,7 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 * <b>Attached storage disks:</b> Disk(Boot disk), Type(SAN), Size(100 GB SAN)
 * <b>Network interface:</b> Uplink port speeds(1 Gbps non rate-limited public & private network uplinks), Public egress - bandwidth(1000 GB)
 
-7 - Repeat the "step 6" and use "bl1srv02" the name of the "Hostname" on "Public instance"<br>
+7 - Repeat the "step 6" of this session and use "bl1srv02" the name of the "Hostname" on "Public instance"<br>
 8 - In the main screen, choose "Catalog" in the bar on the top of the page;<br>
 9 - On the left side menu choose "Storage";<br> 
 10 - The "Service" page will show a list of storage options, choose "Block Storage";<br>
@@ -37,7 +37,7 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 * <b>Size:</b> 200 GB 
 * <b>Endurance (IOPS tiers):</b> 10 IOPS/GB
 
-12 - Once the "step 11" is finished, go to IBM Cloud main screen again, the left side menu choose "List of Resources";<br>
+12 - Once the "step 11" of this session is finished, go to IBM Cloud main screen again, the left side menu choose "List of Resources";<br>
 13 - On the "Resource List" page, expand the "Storage" option;<br>
 14 - Choose the first storage in the list. In this storage page detail, "Volume details" session, input in the "Notes" a description of this Block Storage, preferentially associating it with its function in Db2 pureScale cluster;<br>
 15 - Next, yet in this storage page detail, on the left menu, choose "Authorized hosts" and associate this Block Storage with the hosts "bl1srv01" and "bl1srv02";<br>
@@ -46,6 +46,56 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 # Db2 pureScale Installation Process
 
 ## Pre-requirements Review
+1 - Using "root" credentials, open one ssh session for each host provisioned for this HOW-TO guide: bl1srv01 and bl1srv02;<br>
+2 - The next steps should be executed in the servers listed in the "step 1";<br>
+3 - Install "unzip" package on the system as follow:<br>
+[root@bl1srv02 db2]# yum install unzip -y
+Loaded plugins: product-id, search-disabled-repos, subscription-manager
+rhel-7-server-optional-rpms                                                                                                                                                                                            | 1.8 kB  00:00:00     
+rhel-7-server-rpms                                                                                                                                                                                                     | 2.0 kB  00:00:00     
+rhel-7-server-supplementary-rpms                                                                                                                                                                                       | 2.0 kB  00:00:00     
+Resolving Dependencies
+--> Running transaction check
+---> Package unzip.x86_64 0:6.0-20.el7 will be installed
+--> Finished Dependency Resolution
+
+Dependencies Resolved
+
+==============================================================================================================================================================================================================================================
+ Package                                              Arch                                                  Version                                                   Repository                                                         Size
+==============================================================================================================================================================================================================================================
+Installing:
+ unzip                                                x86_64                                                6.0-20.el7                                                rhel-7-server-rpms                                                170 k
+
+Transaction Summary
+==============================================================================================================================================================================================================================================
+Install  1 Package
+
+Total download size: 170 k
+Installed size: 365 k
+Downloading packages:
+unzip-6.0-20.el7.x86_64.rpm                                                                                                                                                                                            | 170 kB  00:00:00     
+Running transaction check
+Running transaction test
+Transaction test succeeded
+Running transaction
+  Installing : unzip-6.0-20.el7.x86_64                                                                                                                                                                                                    1/1 
+  Verifying  : unzip-6.0-20.el7.x86_64                                                                                                                                                                                                    1/1 
+
+Installed:
+  unzip.x86_64 0:6.0-20.el7                                                                                                                                                                                                                   
+
+Complete!
+4 - Install "unzip" package on the system;<br>
+5 - Install "unzip" package on the system;<br>
+6 - Install "unzip" package on the system;<br>
+7 - Install "unzip" package on the system;<br>
+8 - Install "unzip" package on the system;<br>
+9 - Install "unzip" package on the system;<br>
+10 - Install "unzip" package on the system;<br>
+11 - Install "unzip" package on the system;<br>
+
+
 
 ## Binary Download
 Access the site "[Download DB2 Fix Packs by version for DB2 for Linux, UNIX and Windows](https://www.ibm.com/support/pages/download-db2-fix-packs-version-db2-linux-unix-and-windows)" for perform the download of the Db2 binary. At the moment where this HOW-TO was executed, the last Db2 release available is V11.1.4.4a. This Db2 binary is a complete software with all features available on the release, improvements delivered in the modification pack and APARs for each bug fixed in the Fix Pack. Keep in mind that is the regular approach for each new Db2 binary available for download in this site. Other important thing is the license that comes inside of those binaries is all try out. This means that the software will work well during 30 days with all available features. After this evaluation period a definitive license should be apply on the software for maint its perfect functionality.
