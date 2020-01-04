@@ -57,9 +57,9 @@ Access the site "[Download DB2 Fix Packs by version for DB2 for Linux, UNIX and 
 ## Post Install and Basic Tests
 
 # References for More Information
-I - [IBM Cloud](https://cloud.ibm.com/login)
+I - [IBM Cloud](https://cloud.ibm.com/login)<br>
 II - [IBM Cloud Virtual Servers](https://cloud.ibm.com/docs/vsi?topic=virtual-servers-ordering-vs-public)<br>
 III - [IBM Cloud Storage - Block Storage](https://cloud.ibm.com/docs/infrastructure/BlockStorage?topic=BlockStorage-getting-started)<br>
-IV - [Download DB2 Fix Packs by version for DB2 for Linux, UNIX and Windows](https://www.ibm.com/support/pages/download-db2-fix-packs-version-db2-linux-unix-and-windows)
+IV - [Download DB2 Fix Packs by version for DB2 for Linux, UNIX and Windows](https://www.ibm.com/support/pages/download-db2-fix-packs-version-db2-linux-unix-and-windows)<br>
  - [Introduction to a Db2 pureScale environment](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.licensing.doc/doc/c0057442.html)<br>
  - [Installing a Db2 pureScale environment (Linux)](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0061541.html)<br>
