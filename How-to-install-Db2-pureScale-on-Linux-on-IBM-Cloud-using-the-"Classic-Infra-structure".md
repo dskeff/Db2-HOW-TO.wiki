@@ -131,7 +131,115 @@ SELINUXTYPE=targeted
 ```
 
 <br>
-12 - Review if all "[Preinstallation checklist for Db2 pureScale Feature](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057204.html)" and "[Checking installation prerequisites by using the db2prereqcheck command](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/c0060302.html?pos=3)" are met;<br>
+12 - Review if all "[Preinstallation checklist for Db2 pureScale Feature](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057204.html)" and "[Checking installation prerequisites by using the db2prereqcheck command](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/c0060302.html?pos=3)" are met like:<br>
+
+```
+[root@bl2srv02 server_t]# ./db2prereqcheck -v 11.1.4.4 -p
+
+==========================================================================
+
+Checking prerequisites for DB2 installation with the DB2 pureScale Feature.  Version: "11.1.4.4".  Operating system: "Linux". 
+   
+Validating "Linux distribution " ... 
+   Required minimum operating system distribution: "RHEL"; Version: "6"; Service pack: "7". 
+   Actual operating system distribution Version: "7"; Service pack: "6". 
+   Requirement matched. 
+   
+Validating "SELinux status " ... 
+   SELinux is "disabled ". 
+   Requirement matched. 
+   
+Validating "libc.so version " ... 
+   glibc library is located in the following directory "/usr/lib64/libc-2.17.so". 
+   Required minimum glibc library version: "2.4.0" 
+   Actual glibc library version: "2.17.0" 
+   Requirement matched. 
+   
+Validating "gcc" ... 
+   Package (or file) found: "gcc" 
+   Requirement matched. 
+   
+Validating "binutils" ... 
+   Package (or file) found: "binutils" 
+   Requirement matched. 
+   
+Validating "cpp" ... 
+   Package (or file) found: "cpp" 
+   Requirement matched. 
+   
+Validating "gcc-c++" ... 
+   Package (or file) found: "gcc-c++" 
+   Requirement matched. 
+   
+Validating "kernel-devel" ... 
+   Package (or file) found: "kernel-devel" 
+   Package "kernel-devel" level "3.10.0-957.21.3.el7.x86_64 " match with the system "kernel" level "3.10.0-957.21.3.el7.x86_64". 
+   Requirement matched. 
+   
+Validating "/usr/bin/ksh" ... 
+   Required minimum version for "/usr/bin/ksh": "20100621" 
+   Actual version of package: "20120801" 
+   Requirement matched. 
+   
+Validating "/usr/sbin/ntpd" ... 
+   Required minimum version for "/usr/sbin/ntpd": "4.2.6p5" 
+   Requirement matched. 
+   
+Validating "prereqSAM" ... 
+prereqSAM: All prerequisites for the ITSAMP installation are met on operating system: 
+Red Hat Enterprise Linux Server release 7.6 (Maipo)
+   Requirement matched. 
+   
+Validating "free space" ... 
+The directory "/tmp" has enough space on host "bl2srv02.bacen.poc". 
+   Requirement matched. 
+   
+Validating "free space" ... 
+The directory "/var" has enough space on host "bl2srv02.bacen.poc". 
+   Requirement matched. 
+   
+Validating "free space" ... 
+The directory "/usr" has enough space on host "bl2srv02.bacen.poc". 
+   Requirement matched. 
+   
+Validating "sg3_utils" ... 
+   Package (or file) found: "sg3_utils" 
+   Requirement matched. 
+   
+Validating "sg_persist" ... 
+   Package (or file) found: "/usr/bin/sg_persist" 
+   Requirement matched. 
+   
+Validating "kernel level " ... 
+   Required minimum operating system kernel level: "2.6.16". 
+   Actual operating system kernel level: "3.10.0". 
+   Requirement matched. 
+   
+Validating "C++ Library version " ... 
+   Required minimum C++ library: "libstdc++.so.6" 
+   Standard C++ library is located in the following directory: "/usr/lib64/libstdc++.so.6.0.19". 
+   Actual C++ library: "CXXABI_1.3.1" 
+   Requirement matched. 
+   
+
+Validating "32 bit version of "libstdc++.so.6" " ... 
+   Found the 64 bit "/usr/lib64/libstdc++.so.6" in the following directory "/usr/lib64". 
+   Found the 32 bit "/lib/libstdc++.so.6" in the following directory "/lib". 
+   Requirement matched. 
+   
+Validating "libaio.so version " ... 
+DBT3553I  The db2prereqcheck utility successfully loaded the libaio.so.1 file. 
+   Requirement matched. 
+   
+Validating "libnuma.so version " ... 
+DBT3610I  The db2prereqcheck utility successfully loaded the libnuma.so.1 file. 
+   Requirement matched. 
+   
+Validating "/lib/libpam.so*" ... 
+   Requirement matched. 
+DBT3533I  The db2prereqcheck utility has confirmed that all installation prerequisites were met. 
+```
+
 
 ## Binary Download
 Access the site "[Download DB2 Fix Packs by version for DB2 for Linux, UNIX and Windows](https://www.ibm.com/support/pages/download-db2-fix-packs-version-db2-linux-unix-and-windows)" for perform the download of the Db2 binary. At the moment where this HOW-TO was executed, the last Db2 release available is V11.1.4.4a. This Db2 binary is a complete software with all features available on the release, improvements delivered in the modification pack and APARs for each bug fixed in the Fix Pack. Keep in mind that is the regular approach for each new Db2 binary available for download in this site. Other important thing is the license that comes inside of those binaries is all try out. This means that the software will work well during 30 days with all available features. After this evaluation period a definitive license should be apply on the software for maint its perfect functionality.
