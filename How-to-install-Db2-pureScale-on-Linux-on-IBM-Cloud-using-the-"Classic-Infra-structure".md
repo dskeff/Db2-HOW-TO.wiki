@@ -880,6 +880,24 @@ DB2 Setup log file finished at:  Mon Oct 21 08:25:07 AM 2019 CDT
 
 
 ## Instance Configuration
+1 - Using the "root" credentials, open one ssh session for each host provisioned for this HOW-TO guide: bl1srv01 and bl1srv02;<br>
+2 - The next steps should be executed in one of the servers listed in the "step 1" of this session;<br>
+3 - I choose execute on server "bl1srv01":<br>
+
+```
+cd /opt/ibm/db2/V11.1.4.4a/instance/
+export CT_MANAGEMENT_SCOPE=2
+preprpnode bl1srv01 bl1srv02
+./db2icrt -m bl1srv01 -mnet bl1srv01-1 -cf bl1srv01 -cfnet bl1srv01-1 -instance_shared_dev /dev/sdj -tbdev /dev/sde -u db2ps1 db2ps1
+./db2iupdt -add -cf bl1srv02 -cfnet bl1srv02-1 db2ps1
+db2stop CF 129
+./db2iupdt -add -m bl1srv02 -mnet bl1srv02-1 -mid 1 db2ps1
+db2start CF 129 
+db2start member 1
+./db2cluster -create -filesystem db2data -disk /dev/sdf -mount /db2fs1/db2data
+./db2cluster -create -filesystem db2logs -disk /dev/sdh -mount /db2fs1/db2logs
+```
+
 
 ## Post Install and Basic Tests
 1 - Using the "instance owner" credentials, open one ssh session for each host provisioned for this HOW-TO guide: bl1srv01 and bl1srv02;<br>
