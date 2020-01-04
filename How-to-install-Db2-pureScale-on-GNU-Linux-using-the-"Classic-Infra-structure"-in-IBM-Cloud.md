@@ -1,6 +1,8 @@
 # Overview
 The Db2 pureScale (pS) is one of the Db2's options for cover the "high availability" (HA) subject. The Db2 in this paper is used for reference the Db2 for Linux, UNIX and Windows. The Db2 pS properly delivery "continuous availability" (CA) that means that it is more than simple HA. Until now, the pS environment is designated exclusively for online transaction processing (OLTP) workloads scaling-out clusters improving the availability and scalability.
 
+<b collor="#FF0000">ATTENTION: THIS IS NOT A SIZING OR CAPACITY PLANNING SUGGESTION. THIS IS ONLY A HOW-TO GUIDE THAT ILLUSTRATE HOW TO USE IBM CLOUD CLASSIC INFRA-STRUCTURE FOR DEPLOY A DB2 PURESCALE CLUSTER. CONTACT YOUR IBM REPRESENTATIVE FOR YOUR CUSTOM CASE ANALYSIS.</b>
+
 # Db2 pureScale Architecture Components by IBM
 ![Db2 pureScale Cluster](https://github.com/dskeff/Db2-HOW-TO/blob/master/Selection_496.png)<br/>
 **Figure 1** - The Db2 pureScale cluster architecture provided by IBM in a overview presentation.<br/><br/>
