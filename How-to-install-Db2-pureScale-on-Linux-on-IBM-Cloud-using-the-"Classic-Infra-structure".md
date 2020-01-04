@@ -47,7 +47,7 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 
 ## Pre-requirements Review
 1 - Using "root" credentials, open one ssh session for each host provisioned for this HOW-TO guide: bl1srv01 and bl1srv02;<br>
-2 - The next steps should be executed in the servers listed in the "step 1";<br>
+2 - The next steps should be executed in the servers listed in the "step 1" of this session;<br>
 3 - Confirm the GNU/Linux release:<br>
 
 ```
@@ -112,7 +112,7 @@ Complete!
 8 - In this HOW-TO guide we choose use SOCKET TCPIP as the protocol for Shared Communication Area (SCA) of our Db2 pureScale Cluster. Adjust your file /etc/hosts like described in "[Configuring a TCP/IP network - Linux](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/c0061563.html)";<br>
 9 - Configure the OpenSSH like instruct in: "[Installing and setting up OpenSSH](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0055342.html?pos=3)";<br>
 10 - Create user and groups as following: "[Creating required users for a Db2 pureScale Feature installation](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0055374.html?pos=2)";<br>
-11 - Disable SELINUX as follow:<br>
+11 - Disable SELINUX as follow (this procedure will require a reboot for take effect during this installation process):<br>
 
 ```
 [root@bl2srv02 ~]# cat /etc/sysconfig/selinux
@@ -132,13 +132,57 @@ SELINUXTYPE=targeted
 
 <br>
 12 - Review if all "[Preinstallation checklist for Db2 pureScale Feature](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057204.html)" and "[Checking installation prerequisites by using the db2prereqcheck command](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/c0060302.html?pos=3)" are met;<br>
-13 - ;<br>
-
 
 ## Binary Download
 Access the site "[Download DB2 Fix Packs by version for DB2 for Linux, UNIX and Windows](https://www.ibm.com/support/pages/download-db2-fix-packs-version-db2-linux-unix-and-windows)" for perform the download of the Db2 binary. At the moment where this HOW-TO was executed, the last Db2 release available is V11.1.4.4a. This Db2 binary is a complete software with all features available on the release, improvements delivered in the modification pack and APARs for each bug fixed in the Fix Pack. Keep in mind that is the regular approach for each new Db2 binary available for download in this site. Other important thing is the license that comes inside of those binaries is all try out. This means that the software will work well during 30 days with all available features. After this evaluation period a definitive license should be apply on the software for maint its perfect functionality.
 
 ## Binary Installation
+1 - Using "root" credentials, open one ssh session for each host provisioned for this HOW-TO guide: bl1srv01 and bl1srv02;<br>
+2 - The next steps should be executed in the servers listed in the "step 1" of this session;<br>
+3 - Create the path "/tmp/ibm/db2" below before upload de Db2 binary to the servers listed on the "step 1" of this session:<br>
+
+```
+[root@bl2srv02 ~]# mkdir -p /tmp/ibm/db2
+```
+
+<br>
+4 - Transfer the binary "v11.1.4fp4a_linuxx64_server_t.tar.gz" to the path "/tmp/ibm/db2" on the servers listed on the "step 1" of this session;<br>
+5 - Uncompress and unpack the binary "" on... as follow:<br>
+
+```
+[root@bl2srv02 db2]# tar -xvzf v11.1.4fp4a_linuxx64_server_t.tar.gz
+server_t/
+server_t/db2setup
+server_t/db2checkCOL.tar.gz
+server_t/db2_deinstall
+server_t/installFixPack
+server_t/ibm_im/
+server_t/ibm_im/repository.config
+server_t/ibm_im/groupinstc.ini
+server_t/ibm_im/plugins/
+server_t/ibm_im/plugins/com.ibm.help.common.doc.nl1_7.6.0.v20121115_1733.jar
+(...)
+server_t/db2/linuxamd64/bin/tsamp
+server_t/db2/linuxamd64/bin/db2jdkp
+server_t/db2/linuxamd64/bin/DB2prereqs.xml
+server_t/db2/linuxamd64/bin/db2prereqcheck
+server_t/db2/linuxamd64/bin/hostlookup
+server_t/db2/linuxamd64/bin/db2gpinf
+server_t/db2/linuxamd64/bin/locale
+server_t/db2/linuxamd64/bin/db2usrinf
+server_t/db2/linuxamd64/bin/db2prereqcheckoss
+server_t/db2/linuxamd64/bin/disp_msg
+server_t/db2/linuxamd64/bin/db2ALmanager_install
+server_t/db2/linuxamd64/bin/db2rocmc
+server_t/db2/linuxamd64/bin/db2langdir
+server_t/db2/spec
+server_t/db2/.client
+server_t/db2/.consv
+server_t/db2/.ese
+```
+
+<br>
+6 - ;<br>
 
 ## Instance Configuration
 
