@@ -25,7 +25,6 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 * Image: Red Hat 7.x Minimal (64 bit) - HVM 
 * Attached storage disks: Disk(Boot disk), Type(SAN), Size(100 GB SAN)
 * Network interface: Uplink port speeds(1 Gbps non rate-limited public & private network uplinks), Public egress - bandwidth(1000 GB)
-<br>
 7 - Repeat the "step 6" and use "bl1srv02" the name of the "Hostname" on "Public instance"<br>
 8 - 
 
