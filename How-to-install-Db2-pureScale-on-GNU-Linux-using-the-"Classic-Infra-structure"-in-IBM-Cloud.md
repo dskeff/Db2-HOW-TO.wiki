@@ -31,8 +31,13 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 8 - In the main screen, choose "Catalog" in the bar on the top of the page;<br>
 9 - On the left side menu choose "Storage";<br> 
 10 - The "Service" page will show a list of storage options, choose "Block Storage";<br>
-11 - The "Block Storage" page will show you a list of options for configure your Block Storage. For perform this HOW-TO guide was choosed the following options (we need two of this kind of Block Storage, one for Db2 pureScale Instance and Data; and other for the database Transaction Logs):
+11 - The "Block Storage" page will show you a list of options for configure your Block Storage. For perform this HOW-TO guide was choosed the following options (we need two disks of this kind of Block Storage, one for Db2 pureScale Instance and Data; and other for the database Transaction Logs):
+* <b>Location:</b> US South(DAL13 - Dallas) 
+* <b>Billing Method:</b> Monthly
+* <b>Size:</b> 200 GB 
+* <b>Endurance (IOPS tiers):</b> 10 IOPS/GB
 
+12 - Repeat the "step 11" one more time for provisionning <br>
 
 # Db2 pureScale Installation Process
 ## Pre-requirements Review
