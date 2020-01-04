@@ -37,7 +37,10 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 * <b>Size:</b> 200 GB 
 * <b>Endurance (IOPS tiers):</b> 10 IOPS/GB
 
-12 - Repeat the "step 11" one more time for provisionning <br>
+12 - Once the "step 11" is finished, go to IBM Cloud main screen again, the left side menu choose "List of Resources";<br>
+13 - On the "Resource List" page, expand the "Storage" option;<br>
+14 - Choose the first storage in the list. In this storage page detail, "Volume details" session, input in the "Notes" a description of this Block Storage, preferentially associating it with its function in Db2 pureScale cluster;<br>
+15 - Next, yet in this storage page detail, on the left menu, choose "Authorized hosts" and associate this Block Storage with the hosts "bl1srv01" and "bl1srv02";<br>
 
 # Db2 pureScale Installation Process
 ## Pre-requirements Review
