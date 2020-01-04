@@ -1059,5 +1059,10 @@ I - [IBM Cloud](https://cloud.ibm.com/login)<br>
 II - [IBM Cloud Virtual Servers](https://cloud.ibm.com/docs/vsi?topic=virtual-servers-ordering-vs-public)<br>
 III - [IBM Cloud Storage - Block Storage](https://cloud.ibm.com/docs/infrastructure/BlockStorage?topic=BlockStorage-getting-started)<br>
 IV - [Download DB2 Fix Packs by version for DB2 for Linux, UNIX and Windows](https://www.ibm.com/support/pages/download-db2-fix-packs-version-db2-linux-unix-and-windows)<br>
- - [Introduction to a Db2 pureScale environment](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.licensing.doc/doc/c0057442.html)<br>
- - [Installing a Db2 pureScale environment (Linux)](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0061541.html)<br>
+V - [Introduction to a Db2 pureScale environment](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.licensing.doc/doc/c0057442.html)<br>
+VI - [Installing a Db2 pureScale environment (Linux)](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0061541.html)<br>
+VII - [Installation prerequisites for Db2 pureScale Feature](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057441.html)<br>
+VIII - [Modifying kernel parameters](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0008238.html?pos=3)<br>
+IX - [Configuring a TCP/IP network - Linux](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/c0061563.html)<br>
+X - [Installing and setting up OpenSSH](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0055342.html?pos=3)<br>
+XI - [Creating required users for a Db2 pureScale Feature installation](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0055374.html?pos=2)<br> 
