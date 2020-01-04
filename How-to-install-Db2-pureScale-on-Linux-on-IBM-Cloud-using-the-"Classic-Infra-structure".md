@@ -48,7 +48,7 @@ The Db2 pureScale (pS) is one of the Db2's options for cover the "high availabil
 ## Pre-requirements Review
 
 ## Binary Download
-Access the site "[Download DB2 Fix Packs by version for DB2 for Linux, UNIX and Windows](https://www.ibm.com/support/pages/download-db2-fix-packs-version-db2-linux-unix-and-windows)" for perform the download of the Db2 binary. At the moment where this HOW-TO was executed, the last Db2 release available is V11.1.4.4a.
+Access the site "[Download DB2 Fix Packs by version for DB2 for Linux, UNIX and Windows](https://www.ibm.com/support/pages/download-db2-fix-packs-version-db2-linux-unix-and-windows)" for perform the download of the Db2 binary. At the moment where this HOW-TO was executed, the last Db2 release available is V11.1.4.4a. This Db2 binary is a complete software with all features available on the release, improvements delivered in the modification pack and APARs for each bug fixed in the Fix Pack. Keep in mind that is the regular approach for each new Db2 binary available for download in this site. Other important thing is the license that comes inside of those binaries is all try out. This means that the software will work well during 30 days with all available features. After this evaluation period a definitive license should be apply on the software for maint its perfect functionality.
 
 ## Binary Installation
 
