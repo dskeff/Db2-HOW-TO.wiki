@@ -64,7 +64,7 @@ Linux bl2srv02.bacen.poc 3.10.0-957.21.3.el7.x86_64 #1 SMP Fri Jun 14 02:54:29 E
 ```
 
 <br>
-5 - Install each required library on your OS as instruct in the reference [Installation prerequisites for Db2 pureScale Feature (Intel Linux)](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057441.html) according your GNU/Linux distro as follow:<br>
+5 - Install each required library on your OS as instruct in the reference [Installation prerequisites for Db2 pureScale Feature - Intel Linux](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057441.html) according your GNU/Linux distro as follow:<br>
 
 ```
 [root@bl1srv02 /tmp]# yum install unzip -y
