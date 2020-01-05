@@ -60,7 +60,7 @@ Red Hat Enterprise Linux Server release 7.6 (Maipo)
 
 ```
 [root@bl2srv02 /tmp]# uname -a
-Linux bl2srv02.bacen.poc 3.10.0-957.21.3.el7.x86_64 #1 SMP Fri Jun 14 02:54:29 EDT 2019 x86_64 x86_64 x86_64 GNU/Linux
+Linux bl2srv02.ibm.poc 3.10.0-957.21.3.el7.x86_64 #1 SMP Fri Jun 14 02:54:29 EDT 2019 x86_64 x86_64 x86_64 GNU/Linux
 ```
 
 <br>
@@ -191,15 +191,15 @@ Red Hat Enterprise Linux Server release 7.6 (Maipo)
    Requirement matched. 
    
 Validating "free space" ... 
-The directory "/tmp" has enough space on host "bl2srv02.bacen.poc". 
+The directory "/tmp" has enough space on host "bl2srv02.ibm.poc". 
    Requirement matched. 
    
 Validating "free space" ... 
-The directory "/var" has enough space on host "bl2srv02.bacen.poc". 
+The directory "/var" has enough space on host "bl2srv02.ibm.poc". 
    Requirement matched. 
    
 Validating "free space" ... 
-The directory "/usr" has enough space on host "bl2srv02.bacen.poc". 
+The directory "/usr" has enough space on host "bl2srv02.ibm.poc". 
    Requirement matched. 
    
 Validating "sg3_utils" ... 
