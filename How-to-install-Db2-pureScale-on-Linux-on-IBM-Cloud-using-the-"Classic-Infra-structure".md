@@ -107,7 +107,7 @@ Complete!
 ```
 
 <br>
-6 - Review each "Storage hardware requirements" and "Network prerequisites" explained on the reference: [Installation prerequisites for Db2 pureScale Feature](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057441.html)<br>
+6 - Review each "Storage hardware requirements" and "Network prerequisites" explained on the reference: [https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/r0057441.html](Installation prerequisites for Db2 pureScale Feature) [Installation prerequisites for Db2 pureScale Feature]<br>
 7 - Adjust the Kernel parameters as explained on the reference: [Modifying kernel parameters](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0008238.html?pos=3);<br>
 8 - In this HOW-TO guide we choose use SOCKET TCPIP as the protocol for Shared Communication Area (SCA) of our Db2 pureScale Cluster. Adjust your file /etc/hosts like described in "[Configuring a TCP/IP network - Linux](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/c0061563.html)";<br>
 9 - Configure the OpenSSH like instruct in: "[Installing and setting up OpenSSH](https://www.ibm.com/support/knowledgecenter/SSEPGG_11.5.0/com.ibm.db2.luw.qb.server.doc/doc/t0055342.html?pos=3)";<br>
