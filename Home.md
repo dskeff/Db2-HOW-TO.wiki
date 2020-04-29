@@ -4,7 +4,7 @@ In this wiki, I am going to register many step-by-step about how to perform some
 
 I hope you enjoy! 
 
-If you need some specific step-by-step that was not cover yet here just let me know and I will check how I can help you on that.
+If you need some specific step-by-step that was not cover yet here just let me know and I will check how I can help you with that.
 
 Best regard!
 
