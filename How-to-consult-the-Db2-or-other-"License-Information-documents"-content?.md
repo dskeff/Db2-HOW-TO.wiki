@@ -1,7 +1,7 @@
 For each IBM software, there are License Information documents (LI) that can be reviewed at any time you want.
 
 In the browser of your preference just type "[License Information documents (LI)](http://www-03.ibm.com/software/sla/sladb.nsf)" for access the LI:
-
+![License Information document site](https://github.com/dskeff/Db2-HOW-TO/blob/master/Selection_999(094).png)
 Once there, find the link "[Search for a specific LI](http://www-03.ibm.com/software/sla/sladb.nsf/search/)" and click on it:
 
 A search bar of "Search LI documents" will be available. Next, type in the bar any part of the name of the desired software name for research the related LI document. Try type "Db2 Advanced" and press "ENTER":
